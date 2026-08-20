@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-cream text-ink font-body antialiased;
+}
+
+.dark body { @apply bg-ink text-cream; }
+
+::selection { background: #E8A93B; color: #1B1310; }
+
+.container-px { @apply px-5 sm:px-8 lg:px-12; }
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-marigold px-6 py-3 font-semibold text-ink transition-transform hover:scale-[1.03] hover:bg-marigoldDark active:scale-95;
+}
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-cream/70 px-6 py-3 font-semibold text-cream transition-colors hover:bg-cream hover:text-ink;
+}
+.btn-maroon {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-maroon px-6 py-3 font-semibold text-cream transition-transform hover:scale-[1.03] hover:bg-maroonLight active:scale-95;
+}
+
+.card-surface {
+  @apply bg-surface/90 dark:bg-surface2 rounded-xl2 shadow-card;
+}
+
+.eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.2em] text-marigold;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeUp { animation: fadeUp .6s ease both; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
